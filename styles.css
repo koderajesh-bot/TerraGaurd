@@ -1,0 +1,1374 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{font-family:'DM Sans',system-ui,sans-serif;color:#e8eee8;background:#101511;font-synthesis:none;text-rendering:optimizeLegibility;--bg:#101511;--panel:#171e19;--panel2:#1b241e;--border:#2a352d;--muted:#8e9a90;--green:#79c995;--green2:#315e40;--white:#edf3ed;--amber:#e4b96b;--red:#e17c72}
+*{box-sizing:border-box}body{margin:0;min-width:320px;background:var(--bg)}button{font:inherit;cursor:pointer}button:disabled{opacity:.55;cursor:not-allowed}.app-shell{min-height:100vh}.sidebar{width:248px;position:fixed;inset:0 auto 0 0;background:#131a15;border-right:1px solid #263128;padding:27px 16px 18px;display:flex;flex-direction:column;z-index:5}.brand{display:flex;align-items:center;gap:11px;padding:0 10px 33px}.brand-mark{width:39px;height:39px;display:grid;place-items:center;border-radius:12px;background:#254632;color:#9de0ad}.brand strong{font:800 18px Manrope,sans-serif;letter-spacing:-.5px;display:block}.brand span{display:block;font-size:9px;color:#84968a;letter-spacing:1.65px;margin-top:3px}.workspace-label,.eyebrow{font-size:10px;letter-spacing:1.65px;font-weight:700;color:#7e8d82}.workspace-label{padding:0 11px 12px}.sidebar nav{display:grid;gap:5px}.nav-item{border:0;background:transparent;color:#a1ada3;display:flex;align-items:center;gap:12px;padding:12px 12px;border-radius:9px;text-align:left;font-size:13px;transition:background .15s,color .15s}.nav-item:hover{background:#1b261e;color:#e7f2e8}.nav-item.active{background:#263d2c;color:#a5e1b4;font-weight:600}.nav-chevron{margin-left:auto}.side-spacer{flex:1}.node-card{border:1px solid #2b3b2e;border-radius:12px;background:#18221a;padding:14px 12px;margin:20px 2px 18px}.node-top{display:flex;align-items:center;gap:7px;font-size:9px;color:#91a093;letter-spacing:1px}.pulse{width:7px;height:7px;border-radius:50%;background:#8d938e}.pulse.on{background:#7bd59a;box-shadow:0 0 0 4px #7bd59a18}.node-card>strong{display:block;font-size:12px;margin-top:13px}.node-card p{font-size:11px;color:#91a093;margin:5px 0 13px}.node-foot{border-top:1px solid #2b372d;padding-top:11px;display:flex;align-items:center;gap:7px;color:#a8b3a9;font-size:10px}.sidebar-bottom{display:grid;gap:7px;padding:0 10px;color:#6f7e72;font-size:9px;letter-spacing:.5px}.main-area{margin-left:248px;min-height:100vh}.topbar{height:72px;border-bottom:1px solid #242d26;display:flex;align-items:center;justify-content:space-between;padding:0 35px;background:#111712}.crumb,.top-actions{display:flex;align-items:center;gap:12px}.crumb{font-size:12px;color:#89958b}.crumb strong{font-weight:600;color:#dce5dd}.top-actions{gap:15px}.connection-pill{display:flex;align-items:center;gap:8px;border:1px solid #2d3a30;padding:8px 10px;border-radius:8px;font-size:10px;color:#aab7ac}.connection-pill.online{color:#9edbad;border-color:#31553a;background:#1a2b1e}.connection-pill.offline{color:#f0a29a}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#7d8980;flex-shrink:0}.dot.green{background:#7cd49a}.dot.muted{background:#758078}.dot.red{background:#e17c72}.icon-button,.menu-toggle,.close-menu{display:grid;place-items:center;background:transparent;border:1px solid #303b32;color:#a9b5ab;width:34px;height:34px;border-radius:8px}.avatar{width:31px;height:31px;display:grid;place-items:center;background:#304637;color:#c0e6c9;border-radius:9px;font-size:10px;font-weight:700}.content{max-width:1480px;padding:31px 35px 22px;margin:0 auto}.page-heading{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:24px}.eyebrow{margin-bottom:8px;color:#80bd8e}.page-heading h1{font:700 29px Manrope,sans-serif;letter-spacing:-.8px;margin:0;color:#edf3ed}.page-heading p,.section-title p,.panel-heading p{font-size:12px;color:#8f9b91;margin:8px 0 0}.primary-button,.secondary-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;padding:10px 13px;font-size:11px;font-weight:700;white-space:nowrap}.primary-button{border:1px solid #6bbf85;background:#6fbd86;color:#102016}.primary-button:hover{background:#8bd39e}.secondary-button{border:1px solid #354238;background:#1a231c;color:#c3cec5}.secondary-button:hover{background:#253329}.notice-strip{display:flex;align-items:center;gap:10px;background:#1c271e;border:1px solid #304a34;color:#a9c5ae;border-radius:9px;padding:12px 14px;font-size:11px;line-height:1.6;margin-bottom:19px}.notice-strip svg{flex-shrink:0;color:#83c994}.notice-strip strong{color:#d5e8d8}.summary-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:15px;margin-bottom:28px}.risk-card,.stat-card,.metric-card,.panel{background:var(--panel);border:1px solid var(--border);border-radius:12px}.risk-card{min-height:220px;position:relative;overflow:hidden;padding:20px 20px 15px}.risk-card.good{background:linear-gradient(125deg,#1a2b1e,#172019 70%)}.risk-card.warning{background:linear-gradient(125deg,#342b1b,#1c2119 70%)}.risk-card.danger{background:linear-gradient(125deg,#35201d,#211a18 70%)}.risk-card.neutral{background:linear-gradient(125deg,#202720,#171e19 70%)}.card-topline,.stat-header{display:flex;align-items:center;justify-content:space-between;color:#a2b0a4;font-size:9px;letter-spacing:1.1px;font-weight:700}.card-topline svg{color:#9cba9f}.risk-value{font:800 31px Manrope,sans-serif;letter-spacing:-1px;margin:18px 0 5px}.risk-card.good .risk-value{color:#94d6a4}.risk-card.warning .risk-value{color:#e9c178}.risk-card.danger .risk-value{color:#ee9588}.risk-card.neutral .risk-value{color:#d0d8d0}.risk-card p{font-size:11px;color:#9da99e;max-width:260px;line-height:1.55;margin:0}.risk-bottom{display:flex;align-items:center;gap:7px;font-size:10px;color:#b0bcb1;position:absolute;bottom:17px;z-index:1}.status-bullet{width:6px;height:6px;border-radius:50%;background:#8acb99}.mountain-art{position:absolute;bottom:0;right:0;width:60%;height:100px;color:#80b78c;pointer-events:none}.mountain-art svg{width:100%;height:100%}.stat-card{padding:19px 18px;min-height:220px}.stat-icon{display:grid;place-items:center;width:34px;height:34px;background:#25362a;color:#8dc99b;border-radius:9px}.stat-main{display:block;font:700 20px Manrope,sans-serif;letter-spacing:-.5px;margin:21px 0 7px;color:#e5eee6}.stat-main.compact{font-size:14px;letter-spacing:0}.stat-card p{font-size:11px;color:#929f94;line-height:1.6;min-height:32px;margin:0}.stat-divider{height:1px;background:#2b352d;margin:15px 0 12px}.stat-foot{display:flex;align-items:center;gap:7px;font-size:10px;color:#a0aca2}.section-title,.panel-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.section-title{margin:0 0 15px}.section-title h2,.panel-heading h2{font:700 15px Manrope,sans-serif;letter-spacing:-.2px;margin:0;color:#e5ece6}.text-button{border:0;background:transparent;color:#91c99d;display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:700}.metric-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:25px}.metric-card{padding:15px;min-width:0}.metric-icon{width:32px;height:32px;display:grid;place-items:center;border-radius:9px;background:#23342a;color:#8fcea0;margin-bottom:14px}.metric-label{font-size:10px;color:#a0aca2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.metric-value{font:700 23px Manrope,sans-serif;margin:8px 0 5px;letter-spacing:-.5px;color:#e5eee6}.metric-desc{font-size:9px;color:#78877b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lower-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:15px}.panel{padding:19px;margin-bottom:17px;min-width:0}.panel-heading{margin-bottom:16px}.chart-legend{display:flex;align-items:center;gap:7px;color:#a7b5a8;font-size:10px}.chart-legend i{width:7px;height:7px;border-radius:50%;background:#348653}.chart-wrap{height:220px;width:100%}.empty-chart{height:220px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;text-align:center}.empty-icon{display:grid;place-items:center;width:42px;height:42px;border:1px solid #344137;border-radius:12px;color:#8bb997;background:#1c291f}.empty-chart strong,.empty-state strong{font-size:12px;color:#d6e0d7}.empty-chart span,.empty-state span{font-size:10px;color:#879589;max-width:260px;line-height:1.5}.event-list{display:grid}.event-row{display:flex;gap:10px;padding:11px 0;border-bottom:1px solid #29332b}.event-row:last-child{border-bottom:0}.event-symbol{width:29px;height:29px;display:grid;place-items:center;border-radius:8px;background:#22352a;color:#8ec99c;flex-shrink:0}.event-symbol.amber{background:#3a301f;color:#e6bd72}.event-copy{min-width:0;display:grid;gap:4px}.event-copy strong{font-size:10px;text-transform:capitalize;color:#d8e2d9}.event-copy span{font-size:10px;line-height:1.45;color:#9ba79c}.event-copy small{font-size:9px;color:#758278}.empty-inline{padding:28px;text-align:center;color:#829084;font-size:11px}.footer{display:flex;justify-content:space-between;gap:12px;padding:20px 2px 0;color:#68766b;font-size:9px}.footer>span:last-child{display:flex;align-items:center;gap:7px}.sim-banner{display:flex;align-items:center;gap:12px;background:#392f1c;border:1px solid #6b5128;color:#f0d49a;border-radius:9px;padding:12px 14px;margin-bottom:18px}.sim-banner>svg{flex-shrink:0}.sim-banner div{display:grid;gap:4px;flex:1}.sim-banner strong{font-size:10px;letter-spacing:.4px}.sim-banner span{font-size:10px;color:#d5bd8a}.sim-banner button{border:1px solid #806333;background:#4a3a21;color:#f4d99e;padding:8px 10px;border-radius:7px;font-size:10px}.alert-banner{display:flex;align-items:center;gap:10px;border-radius:8px;padding:11px 13px;margin-bottom:14px;font-size:11px}.alert-banner span{flex:1}.alert-banner button{border:0;background:transparent;color:inherit;display:grid;place-items:center}.alert-banner.error{background:#361f1d;border:1px solid #63312d;color:#f0a59c}.alert-banner.success{background:#1d3223;border:1px solid #31593b;color:#a9dfb5}.table-panel{padding-bottom:0}.source-chip,.count-chip,.health-chip{display:inline-flex;align-items:center;border-radius:5px;padding:5px 7px;font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.3px;white-space:nowrap}.source-chip.sim{background:#3a301e;color:#e8c477}.source-chip.device{background:#203629;color:#9ed8ad}.count-chip{background:#26342a;color:#b3c5b6}.health-chip.ok{background:#203629;color:#9ed8ad}.health-chip.unknown{background:#30362f;color:#b1b8b1}.health-chip.fault{background:#422421;color:#eea198}.data-table-wrap{overflow-x:auto;margin:0 -19px}.data-table-wrap table{border-collapse:collapse;width:100%;text-align:left;font-size:11px}.data-table-wrap th{background:#1b241d;color:#829184;font-size:9px;letter-spacing:.7px;text-transform:uppercase;font-weight:700}.data-table-wrap td,.data-table-wrap th{padding:13px 18px;border-bottom:1px solid #29332b;white-space:nowrap}.data-table-wrap td{color:#b9c5ba}.data-table-wrap tr:last-child td{border-bottom:0}.empty-state{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;padding:42px 20px}.empty-state>svg{color:#83ba91;width:27px;height:27px}.empty-state .primary-button{margin-top:7px}.panel-note{padding:13px 0 15px;color:#819084;font-size:10px;line-height:1.6}.settings-panel{padding:0 19px}.settings-row{display:flex;align-items:center;gap:13px;padding:17px 0;border-bottom:1px solid #29332b}.settings-icon{width:36px;height:36px;display:grid;place-items:center;border-radius:9px;background:#223329;color:#91c99e;flex-shrink:0}.settings-copy{display:grid;gap:5px;flex:1;min-width:0}.settings-copy strong{font-size:12px;color:#d9e4da}.settings-copy span{font-size:10px;color:#8c998e;line-height:1.5}.settings-actions{display:flex;gap:10px;padding:17px 0}.threshold-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.threshold-list div{background:#1c251e;border:1px solid #2b382e;padding:13px;border-radius:8px;display:flex;justify-content:space-between;gap:8px;font-size:10px}.threshold-list span{color:#9aa79c}.threshold-list strong{color:#c8e4ce;white-space:nowrap}.menu-toggle,.mobile-sidebar{display:none}
+@media(max-width:1200px){.sidebar{width:220px}.main-area{margin-left:220px}.content{padding:27px 24px}.topbar{padding:0 24px}.metric-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.summary-grid{grid-template-columns:1fr 1fr}.risk-card{grid-column:span 2}.lower-grid{grid-template-columns:1fr}.risk-card{min-height:200px}}
+@media(max-width:760px){.sidebar{display:none}.main-area{margin-left:0}.topbar{height:62px;padding:0 15px}.menu-toggle{display:grid;width:31px;height:31px;border:0}.crumb{gap:7px}.top-actions{gap:8px}.connection-pill{font-size:0;padding:9px}.connection-pill .dot{width:8px;height:8px}.avatar{display:none}.content{padding:22px 14px}.page-heading{align-items:flex-start;flex-direction:column}.page-heading h1{font-size:25px}.page-heading p{line-height:1.5}.page-heading .primary-button,.page-heading .secondary-button{width:100%}.summary-grid{grid-template-columns:1fr}.risk-card{grid-column:auto}.stat-card{min-height:170px}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.metric-card{padding:12px}.metric-value{font-size:21px}.metric-label{font-size:10px}.lower-grid{grid-template-columns:1fr}.panel{padding:15px}.data-table-wrap{margin:0 -15px}.data-table-wrap td,.data-table-wrap th{padding:12px 14px}.sim-banner{align-items:flex-start;flex-wrap:wrap}.sim-banner div{min-width:180px}.sim-banner button{margin-left:28px}.footer{flex-direction:column}.threshold-list{grid-template-columns:1fr}.mobile-sidebar{display:flex;position:fixed;z-index:20;inset:0 auto 0 0;width:min(290px,90vw);background:#131a15;padding:24px 16px;flex-direction:column;box-shadow:20px 0 80px #0008}.mobile-sidebar .close-menu{display:grid;align-self:flex-end;margin-bottom:10px}.mobile-sidebar .side-spacer{min-height:25px}.settings-row{align-items:flex-start}.settings-row>.health-chip{margin-top:8px}.settings-actions{flex-wrap:wrap}.notice-strip{align-items:flex-start}}
+
+
+/* TerraGuard light workspace theme */
+:root{color:#1d2b22;background:#f4f7f4;--bg:#f4f7f4;--panel:#ffffff;--panel2:#f7faf7;--border:#dce6de;--muted:#68776c;--green:#318451;--green2:#dcefe1;--white:#1d2b22;--amber:#9b6a18;--red:#b34c43}
+body{background:#f4f7f4;color:#1d2b22}
+.sidebar,.mobile-sidebar{background:#ffffff;border-color:#dce6de}
+.brand strong,.page-heading h1,.stat-main,.section-title h2,.panel-heading h2,.settings-copy strong,.empty-chart strong,.empty-state strong{color:#1d2b22}
+.brand span,.workspace-label,.sidebar-bottom,.crumb,.page-heading p,.section-title p,.panel-heading p,.metric-label,.metric-desc,.stat-card p,.risk-card p,.risk-bottom,.node-card p,.node-foot,.settings-copy span,.panel-note,.footer,.empty-chart span,.empty-state span{color:#65746a}
+.nav-item{color:#526257}.nav-item:hover{background:#eef5ef;color:#244b31}.nav-item.active{background:#e5f3e8;color:#286b3e}
+.node-card{background:#f7faf7;border-color:#dce6de}.node-top{color:#65746a}.node-foot{border-color:#e1e9e2}
+.topbar{background:#ffffff;border-color:#dce6de}.crumb strong{color:#26362b}.connection-pill{border-color:#dce6de;color:#526257}.connection-pill.online{background:#eaf6ed;color:#286b3e;border-color:#cde5d2}
+.icon-button,.menu-toggle,.close-menu{border-color:#dce6de;color:#526257}
+.risk-card,.stat-card,.metric-card,.panel{background:#ffffff;border-color:#dce6de}
+.risk-card.good{background:linear-gradient(125deg,#edf7ef,#ffffff 70%)}.risk-card.warning{background:linear-gradient(125deg,#fff8e9,#ffffff 70%)}.risk-card.danger{background:linear-gradient(125deg,#fff0ee,#ffffff 70%)}.risk-card.neutral{background:linear-gradient(125deg,#f0f4f0,#ffffff 70%)}
+.card-topline,.stat-header{color:#66766a}.stat-icon,.metric-icon,.settings-icon{background:#eaf4ec;color:#347d4b}.stat-divider,.event-row,.settings-row{border-color:#e3ebe4}
+.stat-foot,.event-copy span{color:#647369}.event-copy strong{color:#26362b}.event-copy small{color:#758278}.event-symbol{background:#eaf4ec;color:#347d4b}
+.notice-strip{background:#edf6ef;border-color:#d6e8d9;color:#48644f}.notice-strip strong{color:#284c32}
+.secondary-button{border-color:#d4e0d6;background:#f7faf7;color:#334b39}.secondary-button:hover{background:#edf5ef}
+.data-table-wrap th{background:#f2f6f2;color:#647369}.data-table-wrap td{color:#39483d}.data-table-wrap td,.data-table-wrap th{border-color:#e2eae3}
+.settings-panel{background:#ffffff}.threshold-list div{background:#f7faf7;border-color:#dce6de}.threshold-list span{color:#647369}.threshold-list strong{color:#2f6940}
+.chart-wrap .recharts-cartesian-grid line{stroke:#e3ebe4}.empty-icon{border-color:#dce6de;background:#f1f7f2;color:#347d4b}
+.sim-banner{background:#fff7e7;border-color:#f0dba9;color:#795516}.sim-banner span{color:#8b6c30}.sim-banner button{background:#fff1d1;border-color:#e4ca91;color:#795516}
+.alert-banner.error{background:#fff0ee;border-color:#f0cfca;color:#a4433a}.alert-banner.success{background:#edf8ef;border-color:#cfe7d3;color:#2c6b3e}
+.source-chip.device,.health-chip.ok{background:#e8f5eb;color:#286b3e}.source-chip.sim{background:#fff3d9;color:#875d13}.health-chip.unknown{background:#eef2ee;color:#65746a}.health-chip.fault{background:#fff0ee;color:#a4433a}.count-chip{background:#edf3ed;color:#526257}
+.metric-grid{grid-template-columns:repeat(auto-fit,minmax(145px,1fr))}
+/* Live sensor graph layout */
+.live-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.live-chart-grid .panel {
+  margin-bottom: 0;
+  min-width: 0;
+}
+
+.live-chart-grid .chart-wrap {
+  height: 230px;
+}
+
+/* Mobile graph layout */
+@media (max-width: 760px) {
+  .live-chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   TERRAGUARD - WHITE & GREEN GLASSMORPHISM
+   ========================================= */
+
+:root {
+  --bg: #f2f8f3;
+  --panel: rgba(255, 255, 255, 0.78);
+  --panel2: #f7fbf7;
+  --border: #d8e9dc;
+  --muted: #587260;
+  --green: #287747;
+  --green2: #dcefe1;
+  --white: #163f27;
+}
+
+/* Main background */
+body {
+  background: linear-gradient(135deg, #f4faf5, #eaf5ed);
+  color: #244b31;
+}
+
+/* Main content */
+.main-area {
+  background: transparent;
+}
+
+/* Sidebar */
+.sidebar,
+.mobile-sidebar {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: #dcebe0;
+  backdrop-filter: blur(16px);
+}
+
+.brand strong {
+  color: #174c2b;
+}
+
+.brand span,
+.workspace-label,
+.sidebar-bottom {
+  color: #64816b;
+}
+
+.brand-mark {
+  background: #e1f1e5;
+  color: #287747;
+}
+
+.nav-item {
+  color: #486b52;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background: #e4f2e7;
+  color: #176333;
+}
+
+.node-card {
+  background: rgba(233, 246, 236, 0.85);
+  border-color: #cfe5d4;
+}
+
+.node-card > strong {
+  color: #194f2d;
+}
+
+.node-card p,
+.node-foot {
+  color: #55735d;
+}
+
+/* Top navigation */
+.topbar {
+  background: rgba(255, 255, 255, 0.78);
+  border-color: #dcebe0;
+  backdrop-filter: blur(16px);
+}
+
+.crumb,
+.crumb strong {
+  color: #315b3d;
+}
+
+.connection-pill {
+  color: #315b3d;
+  border-color: #cfe3d3;
+}
+
+.connection-pill.online {
+  background: #e5f4e8;
+  color: #176333;
+  border-color: #c6e2cd;
+}
+
+.icon-button,
+.menu-toggle,
+.close-menu {
+  color: #28633a;
+  border-color: #d2e5d6;
+}
+
+/* Headings and descriptions */
+.page-heading h1,
+.section-title h2,
+.panel-heading h2 {
+  color: #174b2a;
+}
+
+.page-heading p,
+.section-title p,
+.panel-heading p {
+  color: #64806a;
+}
+
+.eyebrow {
+  color: #347a49;
+}
+
+/* Glass effect for cards and graph panels */
+.stat-card,
+.metric-card,
+.panel,
+.risk-card {
+  background: rgba(255, 255, 255, 0.70);
+  border: 1px solid rgba(191, 220, 198, 0.85);
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(38, 91, 51, 0.07);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover,
+.metric-card:hover,
+.panel:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(38, 91, 51, 0.12);
+}
+
+/* Sensor reading blocks */
+.metric-card {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.92),
+    rgba(231, 245, 234, 0.78)
+  );
+}
+
+.metric-icon,
+.stat-icon {
+  background: #e2f2e6;
+  color: #287747;
+}
+
+.metric-label {
+  color: #52715a;
+}
+
+/* DARK GREEN READING VALUES */
+.metric-value,
+.stat-main {
+  color: #14532d !important;
+  font-weight: 800;
+}
+
+.metric-desc,
+.stat-card p {
+  color: #66806c;
+}
+
+/* Risk status card */
+.risk-card.good,
+.risk-card.warning,
+.risk-card.danger,
+.risk-card.neutral {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.94),
+    rgba(226, 243, 230, 0.85)
+  );
+}
+
+.risk-card .card-topline,
+.risk-card p,
+.risk-bottom {
+  color: #52715a;
+}
+
+.risk-card.good .risk-value,
+.risk-card.warning .risk-value,
+.risk-card.danger .risk-value,
+.risk-card.neutral .risk-value {
+  color: #14532d;
+}
+
+/* Graph panels */
+.chart-panel {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid #d5e8d9;
+}
+
+.chart-legend {
+  color: #386747;
+}
+
+.chart-legend i {
+  background: #348653;
+}
+
+/* Tables */
+.data-table-wrap th {
+  background: #e8f4eb;
+  color: #326342;
+}
+
+.data-table-wrap td {
+  color: #315b3d;
+}
+
+.data-table-wrap td,
+.data-table-wrap th {
+  border-bottom-color: #dfebe1;
+}
+
+.data-table-wrap tr:hover td {
+  background: #f2f9f3;
+}
+
+/* Health labels */
+.health-chip.ok {
+  background: #e0f2e4;
+  color: #176333;
+}
+
+.health-chip.unknown {
+  background: #edf3ee;
+  color: #587260;
+}
+
+.health-chip.fault {
+  background: #f9e9e7;
+  color: #9c4037;
+}
+
+.source-chip.device,
+.count-chip {
+  background: #e2f2e6;
+  color: #176333;
+}
+
+/* Buttons */
+.primary-button {
+  background: #287747;
+  border-color: #287747;
+  color: #ffffff;
+}
+
+.primary-button:hover {
+  background: #1e6339;
+}
+
+.secondary-button {
+  background: #edf6ef;
+  border-color: #cfe3d3;
+  color: #245d35;
+}
+
+.secondary-button:hover {
+  background: #deefe2;
+}
+
+/* Notices and information blocks */
+.notice-strip {
+  background: rgba(231, 244, 234, 0.85);
+  border-color: #d0e5d5;
+  color: #42684b;
+}
+
+.notice-strip strong {
+  color: #174b2a;
+}
+
+.stat-divider,
+.event-row {
+  border-color: #dce9df;
+}
+
+.stat-foot,
+.event-copy span,
+.event-copy small {
+  color: #64806a;
+}
+
+.event-copy strong {
+  color: #245333;
+}
+
+.event-symbol,
+.settings-icon {
+  background: #e3f2e6;
+  color: #287747;
+}
+
+.settings-copy strong {
+  color: #245333;
+}
+
+.settings-copy span,
+.panel-note {
+  color: #64806a;
+}
+
+.settings-row {
+  border-bottom-color: #dce9df;
+}
+
+.threshold-list div {
+  background: #f0f8f1;
+  border-color: #d8e9dc;
+}
+
+.threshold-list span {
+  color: #55735d;
+}
+
+.threshold-list strong {
+  color: #14532d;
+}
+
+/* Footer */
+.footer {
+  color: #66806c;
+}
+
+/* =========================================
+   LANDSLIDE DASHBOARD - GLASSMORPHISM THEME
+   White + Sage Green + Forest Green
+========================================= */
+
+/* Main dashboard background */
+body {
+  background: linear-gradient(
+    135deg,
+    #f5faf6 0%,
+    #e8f3eb 45%,
+    #f7fbf8 100%
+  ) !important;
+  color: #214b31;
+}
+
+/* Main content background */
+.main-area {
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(167, 211, 177, 0.22),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 90% 80%,
+      rgba(192, 224, 199, 0.25),
+      transparent 35%
+    ) !important;
+}
+
+/* Common glass effect */
+.sidebar,
+.topbar,
+.stat-card,
+.metric-card,
+.panel,
+.risk-card,
+.chart-panel {
+  background: rgba(255, 255, 255, 0.58) !important;
+  backdrop-filter: blur(16px) saturate(130%);
+  -webkit-backdrop-filter: blur(16px) saturate(130%);
+
+  border: 1px solid rgba(255, 255, 255, 0.85) !important;
+
+  box-shadow:
+    0 8px 28px rgba(43, 91, 55, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+
+  border-radius: 18px;
+}
+
+/* Sensor reading cards */
+.stat-card,
+.metric-card {
+  background: rgba(255, 255, 255, 0.52) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stat-card:hover,
+.metric-card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 14px 32px rgba(43, 91, 55, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Reading values */
+.metric-value,
+.stat-main {
+  color: #185c35 !important;
+  font-weight: 700;
+}
+
+/* Card headings */
+.stat-card h3,
+.metric-card h3,
+.panel h3,
+.chart-panel h3 {
+  color: #285d3a;
+}
+
+/* Graph containers */
+.chart-panel,
+.panel {
+  background: rgba(255, 255, 255, 0.48) !important;
+  border: 1px solid rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+/* Sidebar */
+.sidebar {
+  background: rgba(239, 248, 241, 0.72) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Top navigation */
+.topbar {
+  background: rgba(255, 255, 255, 0.65) !important;
+}
+
+/* General text */
+.stat-card,
+.metric-card,
+.panel,
+.chart-panel,
+.risk-card {
+  color: #315a3c;
+}
+
+/* Smooth appearance */
+.stat-card,
+.metric-card,
+.panel,
+.chart-panel,
+.risk-card,
+.sidebar,
+.topbar {
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Mobile adjustments */
+@media (max-width: 760px) {
+  .stat-card,
+  .metric-card,
+  .panel,
+  .chart-panel {
+    border-radius: 14px;
+  }
+}
+
+/* =====================================
+   TERRAGUARD - LOCATION ALERT PANEL
+===================================== */
+
+.geofence-panel {
+  margin-bottom: 20px;
+}
+
+.geofence-panel .panel-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.geofence-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: #8d9b90;
+  background: #26332a;
+}
+
+.geofence-status.active {
+  background: #203c29;
+  color: #9ce0ad;
+}
+
+.geofence-details {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.geofence-details > div {
+  padding: 14px;
+  border: 1px solid #2b3b2e;
+  border-radius: 10px;
+  background: #1c271f;
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.geofence-details span {
+  color: #8f9e92;
+  font-size: 10px;
+}
+
+.geofence-details strong {
+  color: #bce8c5;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.geofence-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px;
+  border: 1px solid #38523c;
+  background: #1d3022;
+  color: #b9d9bf;
+  border-radius: 9px;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.geofence-message svg {
+  flex-shrink: 0;
+}
+
+.geofence-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.geofence-actions > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #91a095;
+  font-size: 10px;
+}
+
+.geofence-disclaimer {
+  color: #849287;
+  font-size: 10px;
+  line-height: 1.6;
+  margin: 14px 0 0;
+}
+
+@media (max-width: 760px) {
+  .geofence-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .geofence-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+/* TERRAGUARD EMERGENCY COMMUNICATION NETWORK */
+
+.communication-panel {
+  margin-bottom: 22px;
+}
+
+.communication-panel .panel-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.communication-panel .panel-heading h2 svg {
+  color: #8fc99c;
+}
+
+.broadcast-chip {
+  display: inline-flex;
+  padding: 6px 9px;
+  border-radius: 6px;
+  background: #26392b;
+  color: #a7d9b2;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .6px;
+}
+
+.communication-zone {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid #304a35;
+  border-radius: 10px;
+  background: #1b291f;
+}
+
+.communication-zone-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  background: #263b2b;
+  color: #9bd4a7;
+}
+
+.communication-zone div:last-child {
+  display: grid;
+  gap: 5px;
+}
+
+.communication-zone strong {
+  color: #d7e8d9;
+  font-size: 12px;
+}
+
+.communication-zone span {
+  color: #91a094;
+  font-size: 10px;
+}
+
+.broadcast-button {
+  width: 100%;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.broadcast-result {
+  padding: 16px;
+  border: 1px solid #60402e;
+  border-radius: 10px;
+  background: #29231e;
+}
+
+.broadcast-result-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  color: #f0c28d;
+  font-size: 11px;
+}
+
+.broadcast-result-heading .broadcast-chip {
+  margin-left: auto;
+}
+
+.broadcast-message {
+  margin: 15px 0;
+  padding: 13px;
+  border-left: 3px solid #d59b59;
+  border-radius: 5px;
+  background: #352b21;
+  color: #eddbc5;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.broadcast-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.broadcast-stats > div {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #394238;
+  border-radius: 8px;
+  background: #202820;
+}
+
+.broadcast-stats svg {
+  color: #9dccaa;
+}
+
+.broadcast-stats strong {
+  color: #e0ebe1;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.broadcast-stats span {
+  color: #8f9e91;
+  font-size: 9px;
+}
+
+.broadcast-disclaimer {
+  margin-top: 14px;
+  color: #d6b98e;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.broadcast-empty {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 23px;
+  border: 1px dashed #39483b;
+  border-radius: 9px;
+  color: #91a094;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.broadcast-empty svg {
+  flex-shrink: 0;
+  color: #91c99e;
+}
+
+.broadcast-error {
+  margin-bottom: 12px;
+  color: #f0a59c;
+  font-size: 11px;
+}
+
+@media (max-width: 760px) {
+  .broadcast-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+/* =========================================
+   EMERGENCY COMMUNICATION OVERVIEW SHORTCUT
+========================================= */
+
+.communication-shortcut {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 20px;
+  padding: 19px 23px;
+
+  text-align: left;
+  color: inherit;
+  font: inherit;
+
+  border: 1px solid rgba(91, 151, 108, 0.24);
+  border-radius: 18px;
+
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.94),
+    rgba(232, 246, 235, 0.88)
+  );
+
+  box-shadow:
+    0 8px 25px rgba(40, 90, 52, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.communication-shortcut:hover {
+  transform: translateY(-2px);
+  border-color: rgba(66, 145, 86, 0.48);
+
+  box-shadow:
+    0 12px 30px rgba(40, 90, 52, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.communication-shortcut:focus-visible {
+  outline: 3px solid rgba(65, 145, 85, 0.35);
+  outline-offset: 3px;
+}
+
+.communication-shortcut-icon {
+  width: 54px;
+  height: 54px;
+  min-width: 54px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #32834a;
+  background: rgba(75, 157, 94, 0.12);
+  border: 1px solid rgba(75, 157, 94, 0.18);
+  border-radius: 15px;
+}
+
+.communication-shortcut-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.communication-shortcut-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.communication-shortcut-heading h3 {
+  margin: 0;
+  color: #244b30;
+  font-size: 16px;
+  font-weight: 750;
+}
+
+.communication-shortcut-tag {
+  padding: 4px 9px;
+  border-radius: 20px;
+
+  color: #347d48;
+  background: rgba(69, 151, 87, 0.10);
+
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.communication-shortcut-content > p {
+  margin: 6px 0 11px;
+  color: #718078;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.communication-shortcut-features {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.communication-shortcut-features span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  color: #4e7257;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.communication-shortcut-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+
+  color: #438b55;
+  background: rgba(75, 157, 94, 0.10);
+  border-radius: 50%;
+}
+
+/* =========================================
+   EMERGENCY COMMUNICATION PAGE
+========================================= */
+
+.communication-page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.communication-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.communication-page-heading h1 {
+  margin: 0 0 6px;
+  color: #244b30;
+}
+
+.communication-page-heading p {
+  margin: 0;
+  color: #77857b;
+  font-size: 13px;
+}
+
+.communication-page-label {
+  padding: 7px 12px;
+  border-radius: 20px;
+  color: #347d48;
+  background: rgba(69, 151, 87, 0.10);
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.7px;
+}
+
+.communication-page-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.communication-page-grid > * {
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .communication-shortcut {
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .communication-shortcut-icon {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+  }
+
+  .communication-shortcut-heading h3 {
+    font-size: 14px;
+  }
+
+  .communication-shortcut-features {
+    gap: 10px;
+  }
+
+  .communication-shortcut-arrow {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+  }
+
+  .communication-page-heading h1 {
+    font-size: 22px;
+  }
+}
+
+/* TERRAGUARD - LIGHT THEME FOR COMMUNICATION PANELS */
+
+.geofence-status {
+  background: #edf5ee;
+  color: #52715a;
+}
+
+.geofence-status.active {
+  background: #e2f2e5;
+  color: #176333;
+}
+
+.geofence-details > div {
+  background: rgba(255,255,255,0.75);
+  border-color: #d8e9dc;
+}
+
+.geofence-details span,
+.geofence-actions > span {
+  color: #64806a;
+}
+
+.geofence-details strong {
+  color: #185c35;
+}
+
+.geofence-message {
+  background: #edf7ef;
+  border-color: #d3e8d7;
+  color: #315b3d;
+}
+
+.geofence-disclaimer {
+  color: #718078;
+}
+
+.broadcast-chip {
+  background: #e5f3e8;
+  color: #286b3e;
+}
+
+.communication-zone {
+  background: #f0f7f1;
+  border-color: #d8e9dc;
+}
+
+.communication-zone-icon {
+  background: #e1f1e5;
+  color: #287747;
+}
+
+.communication-zone strong {
+  color: #245333;
+}
+
+.communication-zone span {
+  color: #64806a;
+}
+
+.broadcast-result {
+  background: #f8faf7;
+  border-color: #e4d8bd;
+}
+
+.broadcast-result-heading {
+  color: #795516;
+}
+
+.broadcast-message {
+  background: #fff8eb;
+  border-left-color: #d59b59;
+  color: #624b2b;
+}
+
+.broadcast-stats > div {
+  background: #f0f7f1;
+  border-color: #d8e9dc;
+}
+
+.broadcast-stats strong {
+  color: #185c35;
+}
+
+.broadcast-stats span {
+  color: #64806a;
+}
+
+.broadcast-empty {
+  border-color: #d8e9dc;
+  color: #64806a;
+}
+
+.broadcast-disclaimer {
+  color: #856b42;
+}
+
+.broadcast-error {
+  color: #a4433a;
+}
+
+/* TERRAGUARD RESIDENT REGISTRATION QR */
+
+.resident-qr-section {
+  margin: 20px 0;
+  padding: 20px;
+  border: 1px solid rgba(91, 153, 113, 0.22);
+  border-radius: 16px;
+  background: rgba(237, 247, 239, 0.65);
+  text-align: center;
+}
+
+.resident-qr-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  margin-bottom: 18px;
+  color: #286b43;
+}
+
+.resident-qr-heading div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.resident-qr-heading span {
+  font-size: 12px;
+  color: #668071;
+}
+
+.resident-qr-code {
+  display: inline-flex;
+  padding: 12px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #dcebe0;
+}
+
+.resident-qr-description {
+  max-width: 390px;
+  margin: 14px auto 10px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #62786a;
+}
+
+.resident-qr-url {
+  overflow-wrap: anywhere;
+  font-size: 11px;
+  color: #34764d;
+  background: rgba(255,255,255,0.7);
+  padding: 9px;
+  border-radius: 8px;
+}
+
+.broadcast-level-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.broadcast-level-section label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #456b53;
+}
+
+.broadcast-level-section select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5e5d9;
+  border-radius: 9px;
+  background: white;
+  color: #315d40;
+  font: inherit;
+}
+/* =====================================
+   TERRAGUARD GLOBAL ALERT POPUPS
+===================================== */
+
+.tg-popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(12, 25, 18, 0.58);
+  backdrop-filter: blur(5px);
+}
+
+.tg-popup {
+  width: min(100%, 490px);
+  padding: 26px;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #183b29;
+  border: 2px solid #dce8df;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
+  animation: tg-popup-enter 0.25s ease-out;
+}
+
+.tg-watch {
+  border-top: 7px solid #e9c34d;
+}
+
+.tg-warning {
+  border-top: 7px solid #ed9138;
+}
+
+.tg-critical {
+  border-top: 7px solid #dc4545;
+}
+
+.tg-checking {
+  border-top: 7px solid #478fd0;
+}
+
+.tg-popup-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.tg-popup-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: #f1f4f2;
+}
+
+.tg-watch .tg-popup-icon {
+  color: #a27b08;
+  background: #fff7d9;
+}
+
+.tg-warning .tg-popup-icon {
+  color: #c46b18;
+  background: #fff0df;
+}
+
+.tg-critical .tg-popup-icon {
+  color: #d52f37;
+  background: #ffeded;
+}
+
+.tg-checking .tg-popup-icon {
+  color: #2878b9;
+  background: #eaf4ff;
+}
+
+.tg-popup-label {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #718176;
+}
+
+.tg-popup-heading h2 {
+  margin: 5px 0 0;
+  font-size: 19px;
+  line-height: 1.35;
+}
+
+.tg-popup-message {
+  margin: 22px 0;
+  color: #506458;
+  line-height: 1.65;
+  font-size: 14px;
+}
+
+.tg-popup-details {
+  display: grid;
+  gap: 0;
+  border: 1px solid #e4ebe5;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.tg-popup-details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 13px 15px;
+  border-bottom: 1px solid #e4ebe5;
+}
+
+.tg-popup-details > div:last-child {
+  border-bottom: none;
+}
+
+.tg-popup-details span {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  color: #819087;
+}
+
+.tg-popup-details strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.tg-popup-acknowledge {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 11px;
+  background: #205c39;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  cursor: pointer;
+}
+
+.tg-popup-acknowledge:hover {
+  background: #16472b;
+}
+
+.tg-popup-footer {
+  margin: 12px 0 0;
+  text-align: center;
+  color: #7d8c82;
+  font-size: 11px;
+}
+
+@keyframes tg-popup-enter {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 520px) {
+  .tg-popup {
+    padding: 19px;
+    border-radius: 16px;
+  }
+
+  .tg-popup-heading h2 {
+    font-size: 16px;
+  }
+
+  .tg-popup-message {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "06ea264a-a35b-4455-bd61-2b5562de96f5",
+    "phone": "+919014487373",
+    "phoneVerified": true,
+    "locationConsent": false,
+    "pushConsent": false,
+    "latestLocation": null,
+    "pushSubscription": null,
+    "createdAt": "2026-11-14T10:28:38.456Z",
+    "updatedAt": "2026-11-14T10:35:59.929Z"
+  }
+]
